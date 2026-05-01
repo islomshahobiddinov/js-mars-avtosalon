@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "model": "BMW m5",
+    "year": 2026,
+    "price": 30000,
+    "img": "https://frankfurt.apollo.olxcdn.com/v1/files/9umxv1r885u21-UZ/image;s=1384x830"
+  },
+  {
+    "id": 2,
+    "model":"Malibu 2"
+  }
+]
