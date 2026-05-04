@@ -1,5 +1,6 @@
 import data from "./data.json" with { type: "json" };
 let cars = document.getElementById("cars");
+let inp = document.getElementById("inp");
 
 function renderCars(carsData = []) {
   cars.innerHTML = "";
@@ -21,3 +22,18 @@ function renderCars(carsData = []) {
   }
 }
 renderCars(data);
+
+inp.addEventListener("input", (e) => {
+  let val = String(e.target.value).toLowerCase();
+  let filtered = data.filter(item => {
+    let carName = item.model.toLowerCase();
+    return carName.startsWith(val); 
+  })
+  renderCars(filtered)
+});
+
+let inp2 = document.getElementById('inp2')
+inp2.addEventListener('input', (e) =>{
+  console.log(e.target.value);
+})
+
